@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="700" viewBox="0 0 240 700">
+  <defs>
+    <linearGradient id="base" x2=".42" y2="1">
+      <stop stop-color="#68080c"/>
+      <stop offset=".32" stop-color="#79080d"/>
+      <stop offset=".6" stop-color="#520509"/>
+      <stop offset="1" stop-color="#63070b"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop stop-color="#c4161f" stop-opacity=".68"/>
+      <stop offset=".52" stop-color="#a30d16" stop-opacity=".38"/>
+      <stop offset="1" stop-color="#93070b" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="shadow">
+      <stop stop-color="#320406" stop-opacity=".7"/>
+      <stop offset="1" stop-color="#320406" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="grain">
+      <feTurbulence type="fractalNoise" baseFrequency=".48" numOctaves="3" seed="19"/>
+      <feColorMatrix type="saturate" values="0"/>
+    </filter>
+  </defs>
+  <path fill="url(#base)" d="M0 0h240v700H0z"/>
+  <path fill="url(#glow)" d="M-52 191C-38 117 39 96 94 136s98 101 47 147-184 55-193-92Z"/>
+  <path fill="url(#shadow)" d="M77 113c14-43 96-56 145-21s89 89 55 143-131 31-176-16c-26-28-36-73-24-106Z"/>
+  <path fill="url(#glow)" d="M119 331c14-56 102-91 139-39s39 113-8 149-147-47-131-110Z"/>
+  <path fill="url(#shadow)" d="M-45 382c21-42 86-58 133-19s25 77 44 109c24 41 11 100-33 107S-87 468-45 382Z"/>
+  <path fill="url(#glow)" d="M-41 547c38-48 131-37 171-2s45 72-5 119S-19 689-54 625c-13-25-8-52 13-78Z"/>
+  <path fill="url(#glow)" opacity=".47" d="M78 662c30-44 118-69 166-40s44 68 11 105S33 726 78 662Z"/>
+  <path filter="url(#grain)" opacity=".08" d="M0 0h240v700H0z"/>
+</svg>

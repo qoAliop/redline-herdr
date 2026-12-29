@@ -2,7 +2,7 @@
 
 A crimson workbench for terminals and coding agents, with a torchlit Guild Hall for delegated work.
 
-![Redline’s four-pane terminal workspace](preview.png)
+![Redline’s Guild Hall with ten adventurers](preview.png)
 
 ## Install
 
@@ -14,9 +14,9 @@ The OpenCode bridge writes local child-session status and short task summaries t
 
 ## Screenshots
 
-| OpenCode workspace | Guild Hall |
+| OpenCode workspace | Four-pane terminal workspace |
 | --- | --- |
-| ![OpenCode workspace](screenshots/opencode.png) | ![Guild Hall with ten adventurers](screenshots/guild-hall.png) |
+| ![OpenCode workspace](screenshots/opencode.png) | ![Four-panel terminal workspace](screenshots/split-terminals.png) |
 | **Result handoff** | **Quest Ledger** |
 | ![An animated handoff beside the throne](screenshots/guild-handoff.png) | ![Quest Ledger with returned results](screenshots/quest-ledger.png) |
 

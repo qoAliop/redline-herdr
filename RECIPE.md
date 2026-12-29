@@ -2,7 +2,7 @@
 
 Redline puts a crimson masthead above a terminal workspace and a pixel-art sidebar. Open the Guild Hall from Live Agents to watch helpers carry work and results between desks.
 
-![Redline's four-pane terminal workspace](preview.png)
+![Redline's Guild Hall with ten adventurers](preview.png)
 
 ## What you see
 
